@@ -1,0 +1,3 @@
+Performed backup
+Performed delete
+Performed restore
